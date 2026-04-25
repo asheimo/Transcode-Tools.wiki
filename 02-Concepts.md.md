@@ -18,8 +18,9 @@ D:\MyRips\                              ← this is your input directory
     The Lord of the Rings (2001).mkv
   Dune (2021)\
     Dune (2021).mkv
-    Dune (2021)-deleted.mkv
-    Dune (2021)-featurette.mkv
+    Theatrical Trailer-trailer.mkv
+    Deleted Scenes-deleted.mkv
+    The Making Of-featurette.mkv
 ```
 
 Each subfolder is a movie (or TV show — more on that below), and the app expects each to contain a properly-named main title file. Extras like featurettes, deleted scenes, and behind-the-scenes content live in the same folder as the main title and are recognized by their filename suffix (`-featurette`, `-deleted`, `-behindthescenes`, etc.).
