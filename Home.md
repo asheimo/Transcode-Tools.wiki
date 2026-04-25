@@ -10,7 +10,7 @@ If you're brand new, start with the **Quick Start**. If you've used the app for 
 
 ## Concepts
 
-- **[Concepts](02-Concepts)** — The folder model, settings files, Remux vs Transcode, hardware acceleration. Read this once and the rest of the guide makes more sense.
+- **[Concepts](02-Concepts.md)** — The folder model, settings files, Remux vs Transcode, hardware acceleration. Read this once and the rest of the guide makes more sense.
 
 ## Workflows
 
