@@ -18,9 +18,14 @@ The input directory is the folder *containing* your movie/show folders, not a mo
 D:\MyRips\                          ← input directory
   Beetlejuice (1988)\               ← these are what populate the folder list
     Beetlejuice (1988).mkv
+    Theatrical Trailer-trailer.mkv
+    Deleted Scenes-deleted.mkv
+    The Making Of-featurette.mkv
   The Lord of the Rings (2001)\
     The Lord of the Rings (2001).mkv
 ```
+
+The filename suffixes (`-trailer`, `-deleted`, `-featurette`, `-behindthescenes`, etc.) are how the app categorizes extras in the file tree. Plex and other media servers use the same convention. The main title file gets no suffix.
 
 When you set the input, the **left pane** fills with the folder names found inside. If the left pane is empty, your input directory is probably pointed one level too deep.
 
