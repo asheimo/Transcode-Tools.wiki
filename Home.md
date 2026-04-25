@@ -6,7 +6,7 @@ If you're brand new, start with the **Quick Start**. If you've used the app for 
 
 ## Quick Start
 
-- **[Quick Start](01-Quick-Start)** — Get from "I just downloaded this" to your first finished file in under 15 minutes.
+- **[Quick Start](01-Quick-Start.md)** — Get from "I just downloaded this" to your first finished file in under 15 minutes.
 
 ## Concepts
 
@@ -20,7 +20,12 @@ If you're brand new, start with the **Quick Start**. If you've used the app for 
 ## Reference
 
 - **[File Name Corrections](05-File-Name-Corrections.md)** — Title case, resolution append, missing year detection.
-- **[User Preferences](06-User-Preferences.md)** — Every tab, every option.
+- **[User Preferences](06-User-Preferences.md)** — Overview of the Preferences window, with detail pages per tab:
+  - [Tool Paths](06a-Preferences-Tool-Paths.md)
+  - [Remux](06b-Preferences-Remux.md)
+  - [Encode](06c-Preferences-Encode.md)
+  - [File Names](06d-Preferences-File-Names.md)
+  - [Logging](06e-Preferences-Logging.md)
 - **[HDR, Dolby Vision, and Special Cases](07-HDR-and-Special-Cases.md)** — HDR10/HDR10+/DoVi, interlaced sources, the visual indicators.
 - **[Logging & Troubleshooting](08-Logging-and-Troubleshooting.md)** — Where logs live, how to read them, common issues.
 - **[Auto-Move and Output Verification](09-Auto-Move.md)** — Completed folders, color flashes, output checkmarks.
