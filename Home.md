@@ -6,7 +6,7 @@ If you're brand new, start with the **Quick Start**. If you've used the app for 
 
 ## Quick Start
 
-- **[Quick Start](01-Quick-Start.md)** — Get from "I just downloaded this" to your first finished file in under 15 minutes.
+- **[Quick Start](01-Quick-Start)** — Get from "I just downloaded this" to your first finished file in under 15 minutes.
 
 ## Concepts
 
