@@ -6,7 +6,7 @@ This page is structured to stand on its own — there's some overlap with [Part 
 
 ## 4.1 Switching to Transcode Mode
 
-Transcode Tools opens in Remux mode by default. To switch, use the mode toggle in the UI (confirm and adjust this line if needed — could be a toolbar button, a dropdown, or a menu item).
+Transcode Tools opens in Remux mode by default. To switch, use the mode toggle in the UI.
 
 [Image: mode-toggle.png]
 
